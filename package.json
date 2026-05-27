@@ -1,0 +1,34 @@
+{
+  "name": "pi-personalize",
+  "version": "0.1.0",
+  "description": "Always-on Pi personalization package using global USER.md and SOUL.md self-improvement files.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/janhoon/pi-personalize.git"
+  },
+  "homepage": "https://github.com/janhoon/pi-personalize#readme",
+  "bugs": {
+    "url": "https://github.com/janhoon/pi-personalize/issues"
+  },
+  "private": true,
+  "keywords": [
+    "pi-package",
+    "pi",
+    "personalization",
+    "self-improvement"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/personalize.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
